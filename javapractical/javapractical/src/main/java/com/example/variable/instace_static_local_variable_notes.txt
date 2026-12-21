@@ -1,0 +1,145 @@
+1.Instance variable
+
+1.1.Defination=
+   If the value of the variable is varied from change object to object such type of variable are called instance variable.
+
+1.2.Declaration and Initialization=
+   1.Instance variables are declared inside the class but outside methods, constructors, and blocks.
+   2.They can be initialized directly at the time of declaration or inside a constructor.
+   3.If no value is assigned, Java automatically provides a default value.
+
+1.3.Memory allocation=
+   1.Instance variables are stored in heap memory as part of an object.
+   2.Memory is allocated when an object is created using the new keyword.
+
+1.4.Default Values=
+   1.Instance variables receive default values automatically if they are not initialized.
+   2.Their default values depend on their data types.
+
+1.5.Scope=
+   1.Instance variables can be accessed throughout the class, depending on their access modifiers.
+   2.Instance variable cannot be accessed from directly inside a static area (like a static method or static block) without
+     an object reference.
+
+Interview Questions=
+1. What is an instance variable in Java?
+2. Where are instance variables declared in Java?
+3. Where are instance variables stored in memory?
+4. When is memory allocated for instance variables?
+5. What are the default values of instance variables?
+6. Why does every object get a separate copy of instance variables?
+7. Can we access instance variables without creating an object?
+8. Can instance variables be accessed inside static methods?
+9. Can we initialize instance variables inside a constructor?
+10. Can instance variables be declared using the final keyword?
+11. Can instance variables be declared using the static keyword?
+12. Can instance variables be declared as private, public, and protected?
+13. What happens if we do not initialize an instance variable?
+14. Can two objects have different values for the same instance variable?
+15. What is the difference between an instance variable and a local variable?
+16. What happens when two reference variables point to the same object?
+17. What is the difference between an instance variable and a reference variable?
+18. Can an instance variable be accessed directly inside a constructor and an instance method?
+19. What happens to instance variables when an object becomes eligible for garbage collection?//marked for reclamation along with the object itself
+20. What is the difference between instance variables and static variables?
+
+
+2.Static Variable
+
+2.1 Definition=
+      If the value of a variable is not varied from object to object, then it is never
+      Recommended declaring that variable at object level we have to declare
+      Such a type of variable at class level using a static modifier is called a static variable.
+
+2.2 Declaration
+    The static variable should be declared in the class directly, but
+    Outside any method or block or constructor with a static modifier.
+
+2.3 Initialization
+    static variable is created at the time of class loading. For the static variables,
+    it is not required to perform initialization explicitly, if you don't initialize them explicitly then  compulsory JVM will provide a default value.
+
+2.4 Memory allocation
+    Memory for static variables is allocated when the JVM initializes the class.
+
+2.5 Scope and lifetime
+    A static variable will be created at the time of class loading and destroy
+    at the time of class unloading. Hence, the scope of the static variable is
+    exactly the same as the scope of class.
+
+Interview Questions
+1. What is a static variable in Java?
+2. Where are static variables declared in Java?
+3. Where are static variables stored in memory?
+4. When is memory allocated for static variables?
+5. What are the default values of static variables?
+6. Why is a static variable shared among all objects of a class?
+7. Can we access static variables without creating an object?
+8. Can static variables be accessed inside static methods?
+9. Can static variables be accessed inside instance methods?
+10. Can we initialize static variables inside a constructor?
+11. Can static variables be declared using the final keyword?
+12. Can static variables be declared as private, public, and protected?
+13. Can we declare a static variable inside a method?
+14. What happens if we modify a static variable using one object?
+15. Can two objects have different values for the same static variable?
+16. What is the difference between static variable and instance variable?
+17. What is the difference between static variable and local variable?
+18. What happens to static variables when an object is garbage collected?
+19. Can we access a static variable using the class name and object reference?
+20. What is the difference between static variable and reference variable?
+
+
+3. Local Variable
+
+3.1 Defination=
+    To meet temporary requirements of the programmer sometimes we have to create variables inside method,
+    constructor or block such type of variable are called local variable.
+
+3.2 Declaration and Initialization
+    1.Local variables are declared inside a method, constructor, or block by specifying the data type followed by the
+      variable name.
+    2.Local variables must be initialized before they are used; otherwise, the compiler generates an error.
+
+3.3 Memory allocation
+    1. Local variables are stored in Stack Memory as part of the method's stack frame.
+    2. Memory is allocated when the method, constructor, or block starts executing.
+    3. Memory is automatically released when the method or constructor execution is completed.
+
+3.4 Default Values
+    1. Local variables do not receive default values automatically by the Java compiler.
+    2. A local variable must be initialized explicitly before using it; otherwise, the compiler generates a compilation error.
+    3. Unlike instance and static variables, local variables cannot be used without assigning a value first.
+
+3.5 Scope
+    1. The scope of a local variable is limited to the method, constructor, or block in which it is declared.
+    2. A local variable cannot be accessed outside its declared method, constructor, or block.
+    3. Once the execution goes outside its declared block, the variable cannot be accessed.    
+
+3.6 lifetime
+    1. The lifetime of a local variable begins when its declaring method, constructor, or block starts executing.
+    2. The local variable exists only during the execution of its declared method or block.
+
+
+Interview Questions=
+
+1. What is a local variable in Java?
+2. Where are local variables declared in Java?
+3. Where are local variables stored in memory?
+4. When is memory allocated for local variables?
+5. What are the default values of local variables?
+6. Why must local variables be initialized before using them?
+7. What is the scope of a local variable in Java?
+8. What is the lifetime of a local variable in Java?
+9. Can we access local variables outside the method in which they are declared?
+10.Can local variables be accessed inside static and instance methods?
+11.Can local variables be declared using the static keyword?
+12.Can local variables be declared using the final keyword?
+13.Can local variables be declared using private, public, and protected?
+14.Can we declare a local variable with the same name as an instance variable?
+15.Can we declare a local variable with the same name as a static variable?
+16.Can we declare a local variable inside a constructor, method, and block?
+17.What happens when a local variable is declared inside a loop or conditional block?
+18.What is the difference between a local variable and an instance variable?
+19.What is the difference between a local variable and a static variable?
+20.What is the difference between a local variable and a reference variable?
