@@ -1,26 +1,25 @@
 2.Static Variable
 
-2.1 Defination=
-    A static variable in Java is a variable declared using the static keyword inside a class, which belongs to the 
-    class rather than individual objects and has only one shared copy for all objects of that class.
+2.1 Definition=
+      If the value of a variable is not varied from object to object, then it is never
+      Recommended declaring that variable at object level we have to declare
+      Such a type of variable at class level using a static modifier is called a static variable.
 
-2.2 Declaration and Initialization
-    1. Static variables are declared inside a class using the static keyword along with a data type and variable name.
-    2. They are declared at the class level, outside methods, constructors, and blocks.
-    3. Static variables can be initialized at the time of declaration or inside a static block.
-    4. If a value is not assigned explicitly, Java automatically assigns a default value.
+2.2 Declaration
+    The static variable should be declared in the class directly, but
+    Outside any method or block or constructor with a static modifier.
 
-2.3 Memory allocation
-    1. Static variables are stored in the class-level memory area associated with the class, not separately inside each object.
-    2. Memory for static variables is allocated when the JVM initializes the class.
-    3. Only one shared copy of a static variable is maintained for all objects of that class.
-    4. Static variables remain available as long as their class remains loaded by the JVM.
+2.3 Initialization
+    static variable is created at the time of class loading. For the static variables,
+    it is not required to perform initialization explicitly, if you don't initialize them explicitly then  compulsory JVM will provide a default value.
 
-2.4 Scope and lifetime
-    1.The scope of a static variable is throughout the class in which it is declared. It can also be accessed outside
-      the class using the class name, depending on its access modifier.
-    2.The lifetime of a static variable begins when the class is initialized and continues until the class is unloaded 
-      by the JVM.
+2.4 Memory allocation
+    Memory for static variables is allocated when the JVM initializes the class.
+
+2.5 Scope and lifetime
+    A static variable will be created at the time of class loading and destroy
+    at the time of class unloading. Hence, the scope of the static variable is
+    exactly the same as the scope of class.
 
 Interview Questions
 1. What is a static variable in Java?
