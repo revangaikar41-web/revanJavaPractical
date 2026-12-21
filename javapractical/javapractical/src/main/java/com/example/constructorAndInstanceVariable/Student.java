@@ -44,6 +44,7 @@ public class Student {
         s3.display();  
         s1=s2;   //both variables share access to the exact same object in heap memory
         System.out.println("ID: "+ s1.id);
+            System.out.println("ID: "+ s2.id);
 
      //s1, s2, s3 object references have separate object copies in the heap area, and if you change any instance variable value with the respective object values are changed object to object.
         }
