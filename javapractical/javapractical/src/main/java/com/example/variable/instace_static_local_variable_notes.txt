@@ -112,13 +112,12 @@ Interview Questions
     3. Unlike instance and static variables, local variables cannot be used without assigning a value first.
 
 3.5 Scope
-    1. The scope of a local variable is limited to the method, constructor, or block in which it is declared.
-    2. A local variable cannot be accessed outside its declared method, constructor, or block.
-    3. Once the execution goes outside its declared block, the variable cannot be accessed.    
+    1. The scope of a local variable is exact to the block in which it is declared. You cannot access
+       it outside that block
 
 3.6 lifetime
-    1. The lifetime of a local variable begins when its declaring method, constructor, or block starts executing.
-    2. The local variable exists only during the execution of its declared method or block.
+    1.Local variables are created while executing the block in which they are declared, and destroyed
+    once that block completes.
 
 
 Interview Questions=
