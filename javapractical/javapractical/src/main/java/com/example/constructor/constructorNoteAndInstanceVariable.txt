@@ -1,17 +1,32 @@
 1. Constructor
 
 1.1 Defination=
-    A constructor is a special class member used to initialize an object when it is created. It has the same name
-    as the class in which it is declared.
-    Constructors do not have a return type, not even void.
-    Constructors are invoked automatically during object creation using the new keyword.
-    A class can have multiple constructors with different parameter lists.
+    Whenever we are creating an object, some piece of code will be executed automatically to perform
+    initialization. this piece of code is nothing but a constructor.
 
-1.2 Declaration and Initialization
-   1.A constructor is declared inside a class using the same name as the class, without any return type, and it can
-     have parameters or no parameters.
-   2.Initialization means assigning initial values to an object's instance variables through a constructor when the
-     object is created. 
+
+1.2 Initialization
+   object creation is not enough; compulsorily we should perform initialization, then only that object
+   is in a position to provide response properly.therefore, the main objective of a constructor is to
+   perform initialization for the newly created object.
+
+1.3 Execution
+   Constructor execute automatically at the time of object creation
+   (e.g., Student s1 = new student("durga", 101);).
+
+1.4 Declaration
+    Declared inside a class, and the name of the class and name of the constructor must be matched
+
+1.5 Return type
+    The return type concept is not applicable for constructors,even void also.if we declare a return
+     type by mistake(e.g., void Test()), we wont get any compile-time or runtime error because the compiler
+      treats it as a normal method(not a constructor)
+
+1.6 Applicable Modifiers
+    the only applicable modifiers for constructors are public, private, protected, <default>[PPPD].
+    Using any other modifier (static, final, strictfp) gives a compile-time error:(static, final, strictfp)
+    is not allowed for here.
+
 
 
      Interview Questions
