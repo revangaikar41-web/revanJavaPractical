@@ -64,18 +64,11 @@
 
 
 
-
-
-
-
-
-
-
 Types of Constructor=
 
 1. Default constructor=
-   A default constructor is a no-argument constructor automatically provided by the Java compiler when a class does not 
-   contain any explicitly declared constructor. It initializes instance variables with their default values.
+   A constructor generated automatically by the compiler when we are not writing any constructor in a
+   class is called Default constructor.
 
 1.1 Declaration and Initialization
     1.A default constructor is automatically provided by the Java compiler when a class does not contain any explicitly 
@@ -122,8 +115,7 @@ Types of Constructor=
 
 
 2.Parameterized Constructor
-  A parameterized constructor is a constructor that accepts one or more parameters to initialize an object's instance
-  variables with specific values when the object is created.
+  A constructor written explicitly by the programmer that accepts one or more parameters is called a parameterized constructor .
 
 2.1 Declaration and Initialization
    1. A parameterized constructor is declared inside a class using the same name as the class and accepting one or more
